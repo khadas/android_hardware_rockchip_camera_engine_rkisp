@@ -1,6 +1,7 @@
 #ifndef _V4L2_ISP10_IOCTL_H
 #define _V4L2_ISP10_IOCTL_H
 
+#include <iostream>
 #include <linux/videodev2.h>
 #include <linux/rk-isp10-ioctl.h>
 #include "ebase/types.h"

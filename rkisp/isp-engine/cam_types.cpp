@@ -1,4 +1,5 @@
 #include "cam_types.h"
+#include <iostream>
 using namespace std;
 
 const char RK_HAL_FMT_STRING::HAL_FMT_STRING_NV12[] = "nv12";
